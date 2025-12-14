@@ -3,7 +3,7 @@
 import { useState } from "react";
 import axios from "axios";
 
-const SERVER_URL = "http://localhost:5000";
+const SERVER_URL = "https://st.merdanusa.su" || "http://localhost:5000";
 
 export default function Home() {
   const [stage, setStage] = useState("idle");
